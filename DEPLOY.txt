@@ -1,0 +1,13 @@
+GAME HUB — NEON DASH EASY PROGRESSION UPDATE
+
+Replace the existing Geometry-dash folder in your GitHub repository with this
+updated Geometry-dash folder. Keep the folder name exactly: Geometry-dash.
+
+The rest of the website and Crazy-street-racer folder are preserved in this ZIP.
+Commit the changes, then refresh the game page.
+
+Difficulty progression:
+- Early section: slower speed, widely spaced single spikes.
+- Middle section: speed increases and blocks appear.
+- Final section: double spikes and tighter spacing.
+- Collision area is slightly more forgiving.

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="Discover free online games at Game Hub. Play arcade, puzzle, memory and racing games instantly.">
+  <title>Game Hub — Play Free Online Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Game Hub home"><span class="logo-mark">G</span><span>GAME<span class="logo-accent">HUB</span><small>PLAY YOUR WAY</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-active" href="#home">Home</a><a href="#games">Discover</a><a href="#categories">Categories</a>
+    </nav>
+    <div class="header-actions"><div class="mini-player"><span class="online-dot"></span><span id="playerName">Guest</span></div><button id="authBtn" class="sign-in" onclick="openAuth()">Sign In</button><button id="logoutBtn" class="sign-in" onclick="logout()" hidden>Logout</button></div>
+  </header>
+
+  <main id="home">
+    <section class="hero-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT FAVORITE GAME STARTS HERE</div>
+        <h1>Press play.<br><span>Escape reality.</span></h1>
+        <p>Quick games, big challenges and endless fun. Pick a game and jump straight into the action — no downloads needed.</p>
+        <div class="hero-actions"><a class="primary" href="#games">Explore games <span>↗</span></a><div class="hero-proof"><div class="proof-avatars"><i>🎮</i><i>🏎️</i><i>🧩</i></div><span><b>7 games</b><small>ready to play</small></span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Game controller illustration"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-glow"></div><div class="controller">🎮</div><span class="float-chip chip-one">⚡ ARCADE</span><span class="float-chip chip-two">🏆 CHALLENGE</span><span class="float-chip chip-three">🎯 HAVE FUN</span></div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 / 03</span></div>
+    </section>
+
+    <section class="quick-stats" aria-label="Player stats">
+      <div class="stat"><span class="stat-icon">👤</span><span><small>PLAYER</small><b id="playerStat">Guest</b></span></div>
+      <div class="stat"><span class="stat-icon">⭐</span><span><small>YOUR SCORE</small><b id="score">0</b></span></div>
+      <div class="stat"><span class="stat-icon">🎮</span><span><small>GAMES TO PLAY</small><b>07</b></span></div>
+      <div class="stat stat-note"><span class="live-pulse"></span><span><small>STATUS</small><b>All games online</b></span></div>
+    </section>
+
+    <section class="category-strip" id="categories"><div><span class="section-kicker">BROWSE YOUR MOOD</span><h2>Play by <span>category</span></h2></div><div class="category-pills"><button class="category-pill active" data-filter="all">All games</button><button class="category-pill" data-filter="puzzle">🧩 Puzzle</button><button class="category-pill" data-filter="arcade">🕹️ Arcade</button><button class="category-pill" data-filter="racing">🏎️ Racing</button><button class="category-pill" data-filter="strategy">♟️ Strategy</button></div></section>
+
+    <section class="games-section" id="games">
+      <div class="games-heading"><div><span class="section-kicker">THE GAME LIBRARY</span><h2>Find your next <span>adventure.</span></h2><p>Hand-picked fun. Choose a game and start playing.</p></div><div class="library-count"><b>07</b><span>GAMES<br>AVAILABLE</span></div></div>
+      <div class="toolbar"><label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games..." aria-label="Search games"><kbd>⌘ K</kbd></label><span class="results-label" id="resultsLabel">Showing all 7 games</span></div>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card card-purple" data-category="puzzle" data-name="number guess"><div class="card-visual visual-number"><span class="visual-orb">?</span><span class="visual-decoration">✦</span><span class="visual-tag">BRAIN TEASER</span></div><div class="card-info"><div class="card-meta"><span>🧩 PUZZLE</span><span class="difficulty">EASY</span></div><h3>Number Guess</h3><p>Can you crack the secret number?</p><button class="play-link" onclick="startGame('number')">Play now <span>→</span></button></div></article>
+        <article class="game-card card-blue" data-category="puzzle" data-name="memory match"><div class="card-visual visual-memory"><span class="memory-tile">★</span><span class="memory-tile">?</span><span class="memory-tile">♦</span><span class="memory-tile">?</span><span class="visual-tag">MATCH THEM UP</span></div><div class="card-info"><div class="card-meta"><span>🧩 PUZZLE</span><span class="difficulty">EASY</span></div><h3>Memory Match</h3><p>Flip, remember and match every pair.</p><button class="play-link" onclick="startGame('memory')">Play now <span>→</span></button></div></article>
+        <article class="game-card card-orange" data-category="arcade" data-name="math challenge"><div class="card-visual visual-math"><span class="math-symbol">＋</span><span class="math-symbol">×</span><span class="math-symbol">＝</span><span class="visual-tag">BEAT THE CLOCK</span></div><div class="card-info"><div class="card-meta"><span>🕹️ ARCADE</span><span class="difficulty">MEDIUM</span></div><h3>Math Challenge</h3><p>Put your quick-thinking skills to work.</p><button class="play-link" onclick="startGame('math')">Play now <span>→</span></button></div></article>
+        <article class="game-card card-pink" data-category="puzzle" data-name="word scramble"><div class="card-visual visual-word"><span class="letter-tile">W</span><span class="letter-tile">O</span><span class="letter-tile">R</span><span class="letter-tile">D</span><span class="visual-tag">WORD MASTER</span></div><div class="card-info"><div class="card-meta"><span>🧩 PUZZLE</span><span class="difficulty">MEDIUM</span></div><h3>Word Scramble</h3><p>Unscramble letters to reveal the word.</p><button class="play-link" onclick="startGame('word')">Play now <span>→</span></button></div></article>
+        <article class="game-card card-green" data-category="strategy" data-name="tic tac toe"><div class="card-visual visual-tic"><span>×</span><span>○</span><span>×</span><span>○</span><span>×</span><span>○</span><span class="visual-tag">MAKE YOUR MOVE</span></div><div class="card-info"><div class="card-meta"><span>♟️ STRATEGY</span><span class="difficulty">EASY</span></div><h3>Tic Tac Toe</h3><p>Outsmart the computer in a classic duel.</p><button class="play-link" onclick="startGame('tic')">Play now <span>→</span></button></div></article>
+        <article class="game-card card-red featured-card" data-category="racing" data-name="crazy street racer"><div class="card-visual visual-racer"><span class="racer-emoji">🏎️</span><span class="speed-lines"></span><span class="visual-tag">NEW RELEASE</span><span class="hot-label">HOT</span></div><div class="card-info"><div class="card-meta"><span>🏎️ RACING</span><span class="difficulty">ACTION</span></div><h3>Crazy Street Racer</h3><p>Dodge traffic, hit the gas and beat your best.</p><a href="Crazy-street-racer/index.html" class="play-link">Play now <span>→</span></a></div></article>
+        <article class="game-card card-blue" data-category="arcade" data-name="geometry dash neon dash"><div class="card-visual visual-neon-dash"><span class="dash-cube">◆</span><span class="dash-spike">▲ ▲ ▲</span><span class="visual-tag">NEW ARCADE</span></div><div class="card-info"><div class="card-meta"><span>🕹️ ARCADE</span><span class="difficulty">CHALLENGE</span></div><h3>Neon Dash</h3><p>Jump over neon hazards and beat the level.</p><a href="Geometry-dash/index.html" class="play-link">Play now <span>→</span></a></div></article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden><span>🔎</span><h3>No games found</h3><p>Try another name or category.</p><button class="reset-filter" id="resetFilters">Show all games</button></div>
+    </section>
+
+    <section class="join-banner"><div class="join-icon">🏆</div><div><span class="section-kicker">MAKE IT YOUR GAME HUB</span><h2>Keep your score. <span>Beat your best.</span></h2><p>Sign in to keep track of your points as you play.</p></div><button onclick="openAuth()" class="banner-button">Join the fun <span>→</span></button></section>
+
+    <section id="playArea" class="play-area" hidden><button class="back" onclick="closeGame()">← Back to Games</button><h2 id="gameTitle"></h2><p id="gameMessage"></p><div id="gameContent"></div></section>
+  </main>
+
+  <div id="authModal" class="modal" hidden><form class="auth-box" onsubmit="handleAuth(event)"><button type="button" class="close" onclick="closeAuth()">✕</button><div class="auth-mark">G</div><h2 id="authTitle">Welcome Back</h2><p>Join the Game Hub community</p><input id="username" placeholder="Username" autocomplete="username" required><input id="password" type="password" placeholder="Password" autocomplete="current-password" minlength="6" required><button class="primary" type="submit" id="submitAuth">Sign In</button><p id="authError" role="alert"></p><p><span id="switchText">Don't have an account?</span> <a href="#" onclick="toggleAuth(event)" id="switchAuth">Sign Up</a></p></form></div>
+  <footer><a class="footer-logo" href="#home">GAME<span>HUB</span></a><p>Good games. Great moments. Play your way.</p><span>© 2026 GAME HUB · MADE FOR PLAYERS</span></footer>
+  <script>
+    // Library search and category filters
+    document.addEventListener('DOMContentLoaded', () => {
+      const search = document.getElementById('gameSearch');
+      const cards = [...document.querySelectorAll('.game-card')];
+      const pills = [...document.querySelectorAll('.category-pill')];
+      const label = document.getElementById('resultsLabel');
+      const empty = document.getElementById('emptyState');
+      let active = 'all';
+      function filterGames() {
+        const query = search.value.trim().toLowerCase();
+        let shown = 0;
+        cards.forEach(card => {
+          const match = (active === 'all' || card.dataset.category === active) && card.dataset.name.includes(query);
+          card.hidden = !match;
+          if (match) shown++;
+        });
+        label.textContent = `Showing ${shown} of ${cards.length} games`;
+        empty.hidden = shown !== 0;
+      }
+      pills.forEach(pill => pill.addEventListener('click', () => {
+        active = pill.dataset.filter;
+        pills.forEach(item => item.classList.toggle('active', item === pill));
+        filterGames();
+      }));
+      search.addEventListener('input', filterGames);
+      document.getElementById('resetFilters').addEventListener('click', () => {
+        active = 'all'; search.value = '';
+        pills.forEach(pill => pill.classList.toggle('active', pill.dataset.filter === 'all'));
+        filterGames();
+      });
+      document.addEventListener('keydown', event => {
+        if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); search.focus(); }
+      });
+    });
+  </script>
+</body>
+</html>
