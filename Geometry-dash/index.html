@@ -1,59 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080d19">
-  <meta name="description" content="Jump, dodge and dash through a neon obstacle course in Neon Dash, an original rhythm platform game.">
-  <title>Neon Dash — Game Hub</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Neon Dash | Game Hub</title>
+<link href="style.css" rel="stylesheet">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="../index.html"><span class="brand-mark">G</span> GAME<span>HUB</span></a>
-    <a class="back-link" href="../index.html">← Back to Game Hub</a>
-  </header>
-  <main class="shell">
-    <section class="intro">
-      <div class="eyebrow"><i></i> ARCADE • RHYTHM PLATFORMER</div>
-      <h1>NEON <span>DASH</span></h1>
-      <p>Clear three stages: Level 1 starts easy, Level 2 gets harder, and Level 3 is the ultimate challenge.</p>
-    </section>
-    <section class="game-panel" aria-label="Neon Dash game">
-      <div class="hud">
-        <div><small>RUN DISTANCE</small><strong id="distance">0m</strong></div>
-        <div class="progress-wrap"><div class="progress-label"><span>EASY START</span><span id="progressText">0%</span></div><div class="progress-track"><div id="progressBar"></div></div></div>
-        <div class="best"><small>BEST</small><strong id="best">0m</strong></div>
-      </div>
-      <div class="canvas-wrap">
-        <canvas id="game" width="960" height="380" aria-label="Game canvas. Press Space, Arrow Up, click or tap to jump."></canvas>
-        <div class="overlay" id="overlay">
-          <div class="overlay-card">
-            <div class="cube-icon">◆</div>
-            <p class="overlay-kicker" id="overlayKicker">READY, PLAYER ONE?</p>
-            <h2 id="overlayTitle">FIND YOUR<br><span>RHYTHM.</span></h2>
-            <p id="overlayText">Your first jumps are easy. The speed and obstacles increase gradually as you advance.</p>
-            <button id="startBtn">START RUN <span>→</span></button>
-            <small>SPACE / ↑ / CLICK / TAP TO JUMP</small>
-          </div>
-        </div>
-      </div>
-      <div class="game-controls">
-        <span><kbd>SPACE</kbd> or <kbd>↑</kbd> Jump</span>
-        <span class="control-note">Tap anywhere on the track on mobile</span>
-        <button id="soundBtn" class="sound-btn" aria-pressed="true">♫ SOUND ON</button>
-      </div>
-    </section>
-    <section class="tips">
-      <div><span>01</span><h3>TIME YOUR JUMPS</h3><p>Tap once to leap over the neon hazards.</p></div>
-      <div><span>02</span><h3>STAY IN THE FLOW</h3><p>Complete each 100% course to unlock a short level-intro cutscene and a tougher next stage.</p></div>
-      <div><span>03</span><h3>BEAT YOUR BEST</h3><p>Beat all three levels and set a new personal best.</p></div>
-    </section>
-  </main>
-  <footer>AN ORIGINAL GAME BY <b>GAME HUB</b> · MADE FOR PLAYERS</footer>
+<canvas id="c"></canvas>
+<header>
+  <a href="../index.html">← Game Hub</a>
+  <span><button id="snd">🔊</button> <button id="pz">Ⅱ</button> <button id="home">☰</button></span>
+</header>
+<div id="bar"><i id="fill"></i></div>
+<div id="info"></div>
+<div id="menu">
+  <h1>Neon Dash</h1>
+  <p id="title">Tap, click or Space to jump. Hold to fly the ship.</p>
+  <div id="levels"></div>
+  <button id="practice">Practice: Off</button>
+  <div id="colors"></div>
+</div>
+<script src="script.js"></script>
 </body>
 </html>
