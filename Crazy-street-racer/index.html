@@ -1,103 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-    content="width=device-width, initial-scale=1.0,
-    maximum-scale=1.0, user-scalable=no">
-
-  <title>Crazy Street Racer | Game Hub</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="script.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Crazy Street Racer | Game Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
 </head>
 <body>
-
-  <header class="topbar">
-    <a href="../index.html" class="back">← GAME HUB</a>
-    <h1>CRAZY STREET RACER</h1>
-    <span class="version">REAL 3D CITY DRIVE</span>
-  </header>
-
-  <main class="game-container">
-
-    <section class="dashboard">
-      <div class="stat">
-        <small>SCORE</small>
-        <strong id="score">0</strong>
-      </div>
-
-      <div class="stat">
-        <small>BEST</small>
-        <strong id="best">0</strong>
-      </div>
-
-      <div class="stat">
-        <small>SPEED KM/H</small>
-        <strong id="speed">0</strong>
-      </div>
-      <div class="stat distance-stat">
-        <small>DISTANCE</small>
-        <strong id="distance">0 m</strong>
-      </div>
-    </section>
-
-    <section class="game-wrapper">
-
-      <div id="game3d" aria-label="3D car driving game"></div>
-
-      <div class="overlay" id="overlay">
-        <div class="menu-box">
-          <div class="car-logo">🏎️</div><div class="menu-kicker">GAME HUB PRESENTS</div>
-          <h2 id="overlayTitle">CRAZY STREET RACER</h2>
-          <p id="overlayText">
-            Drive a real-time 3D highway. Steer through traffic, accelerate, brake and use nitro.
-          </p>
-          <button id="startBtn">START RACE</button>
-        </div>
-      </div>
-
-      <div class="pause-indicator" id="pauseIndicator" hidden>
-        PAUSED
-      </div>
-
-    </section>
-
-    <section class="nitro-panel">
-      <div class="nitro-heading"><span>⚡ NITRO BOOST</span><strong>SHIFT</strong></div>
-      <div class="nitro-track"><div id="nitroFill" class="nitro-fill"></div></div>
-      <button id="nitroBtn" class="nitro-button" type="button">HOLD FOR NITRO ⚡</button>
-    </section>
-
-    <section class="game-buttons">
-      <button id="soundBtn" type="button">🔊 SOUND ON</button>
-      <button id="pauseBtn">Ⅱ PAUSE</button>
-      <button id="restartBtn">↻ RESTART</button>
-    </section>
-
-    <section class="controls">
-
-      <div class="control-info">
-        <h3>CONTROLS</h3>
-        <p>PC: A/D or ←/→ steer • W/↑ accelerate • S/↓ brake • SHIFT nitro</p>
-        <p>Mobile: Hold steering buttons • Nitro button for boost</p>
-      </div>
-
-      <div class="touch-controls">
-        <button class="move-btn" id="leftBtn"
-          aria-label="Move left">◀</button>
-
-        <button class="move-btn" id="rightBtn"
-          aria-label="Move right">▶</button>
-      </div>
-
-    </section>
-
-    <p class="footer">
-      GAME HUB BY HUSSAIN © 2026
-    </p>
-
-  </main>
-
+<canvas id="c"></canvas>
+<div id="hud">
+  <nav><a href="../index.html">← Game Hub</a><span><button id="snd">🔊</button> <button id="pz">Ⅱ</button> <button id="rs">↻</button></span></nav>
+  <div class="stats"><div>Score<b id="score">0</b></div><div>Best<b id="best">0</b></div><div>km/h<b id="kmh">0</b></div><div>km<b id="dist">0.00</b></div></div>
+  <div id="lives"></div><div class="nitro"><i id="bar"></i></div>
+  <div id="msg"></div>
+</div>
+<div id="pad"><span><button data-k="l">◀</button><button data-k="r">▶</button></span><span><button data-k="b">Brake</button><button data-k="n" class="n">Nitro</button></span></div>
+<div id="menu">
+  <h1 id="title">Crazy Street Racer</h1>
+  <p id="info">Dodge traffic, shave past cars for combos, grab coins and power-ups.</p>
+  <div id="paint"></div>
+  <button id="go">Start race</button>
+  <small>A/D or ←/→ steer, W faster, S brake, Shift nitro, P pause</small>
+  <small>Game Hub by Hussain © 2026</small>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
