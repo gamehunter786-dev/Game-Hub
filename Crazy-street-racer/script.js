@@ -180,7 +180,7 @@ function drawCar(x, y, color, w = 46, h = 78) {
 
 function movePlayer(dt) {
 
-  const step = player.moveSpeed * dt;
+  const step = player.moveSpeed * dt * 0.06;
 
   if (input.left) {
     player.x -= step;
