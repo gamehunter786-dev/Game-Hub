@@ -262,3 +262,16 @@ button {
     height: 60px;
   }
 }
+
+.game-wrapper {
+  max-width: 420px;
+  margin: auto;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 3 / 5;
+}
