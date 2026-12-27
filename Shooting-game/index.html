@@ -8,17 +8,22 @@
 </head>
 <body>
 <canvas id="c"></canvas>
-<div id="hud"><div id="hurt"></div><div id="cross">+</div><div id="msg"></div><div id="stats"></div><div id="hp"></div><div id="ammo"></div></div>
-<canvas id="radar" width="90" height="90"></canvas>
-<button id="fire" class="t">FIRE</button><button id="jump" class="t">JUMP</button><button id="rel" class="t">RELOAD</button><button id="swap" class="t">SWAP</button>
+<div id="scope" class="h"></div><div id="hurt" class="h"></div><div id="cross" class="h">+</div>
+<div id="top" class="h"></div><div id="msg" class="h"></div><div id="bar" class="h"></div>
+<canvas id="radar" class="h" width="90" height="90"></canvas>
+<div id="stick" class="h"></div><div id="knob" class="h"></div>
+<button id="fire" class="b">FIRE</button><button id="aim" class="b">AIM</button><button id="jump" class="b">JUMP</button><button id="duck" class="b">DUCK</button><button id="rel" class="b">RELOAD</button><button id="swap" class="b">GUN</button><button id="nade" class="b">BOMB</button>
 <button id="pz">Ⅱ</button>
 <div id="menu">
-  <h1 id="title">Neon Strike</h1>
-  <p id="info">Phone: left side moves, right side looks. Best in landscape.<br>PC: WASD, mouse, Space, Shift, R reload, Q swap, P pause.</p>
-  <button id="go">Start mission</button>
+  <h1 id="title">NEON STRIKE</h1>
+  <p id="info">Phone: left side moves (push far to sprint), right side looks.<br>PC: WASD, Shift sprint, Space jump, C duck, right-click aim,<br>R reload, Q or 1-3 guns, G grenade, P pause.</p>
+  <label>Sensitivity <input id="sens" type="range" min="0.4" max="2.5" step="0.1" value="1"></label>
+  <button id="go" disabled>Loading soldiers…</button>
 </div>
 <a id="back" href="../index.html">← Game Hub</a>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/utils/SkeletonUtils.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
