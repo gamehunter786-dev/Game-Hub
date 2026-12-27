@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Crazy Bike Racer | Game Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <nav><a href="../index.html">← Game Hub</a><span><button id="snd">🔊</button> <button id="pz">Ⅱ</button></span></nav>
+  <div id="stats"></div><div class="bar"><i id="nitro"></i></div><div id="mission"></div><div id="msg"></div>
+</div>
+<div id="pad">
+  <span><button data-k="l">◀</button><button data-k="r">▶</button></span>
+  <span><button data-k="b">Brake</button><button data-k="w">Wheelie</button><button data-k="n" class="n">Nitro</button></span>
+</div>
+<div id="menu">
+  <h1>Crazy Bike Racer</h1>
+  <p id="info"></p>
+  <div id="garage"></div>
+  <button id="go">Start ride</button>
+  <small>A/D steer, W fast, S brake, Shift nitro, Space wheelie, P pause.<br>In the air: hold Space to backflip, S to tilt forward.</small>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
