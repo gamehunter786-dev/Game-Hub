@@ -153,3 +153,23 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden){render();
 // games that are not uploaded yet stay hidden
 //[...new Set(GAMES.map(g=>pathOf(g)))].forEach(p=>fetch(p,{method:'HEAD'}).then(r=>{if(!r.ok){hidden.add(p);render();}}).catch(()=>{}));
 render();
+/* ---------- install app ---------- */
+let installEvent=null;
+const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const showInstall=()=>{$('#install').hidden=standalone();};
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvent=e;showInstall();});
+addEventListener('appinstalled',()=>{installEvent=null;$('#install').hidden=true;toast('App installed! Open it from your home screen.');});
+$('#install').onclick=async()=>{
+  if(installEvent){
+    installEvent.prompt();
+    await installEvent.userChoice;
+    installEvent=null;
+  }else if(ios){
+    toast('Tap the Share button, then "Add to Home Screen".');
+  }else{
+    toast('Open the browser menu (⋮) and tap "Install app" or "Add to Home screen".');
+  }
+};
+showInstall();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
