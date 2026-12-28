@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Game Hub — Play Free Online Games</title>
+<meta name="description" content="Play free racing, shooting, arcade and puzzle games at Game Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="./">🎮 GAME<b>HUB</b></a>
+  <button id="theme" class="btn ghost" aria-label="Change theme">◐</button>
+  <button id="account" class="btn">Sign in</button>
+</header>
+<main>
+  <section class="hero">
+    <p>WELCOME TO GAME HUB</p>
+    <h1 id="hello">Press play. Save your best.</h1>
+    <button class="btn" id="random">🎲 Surprise me</button>
+    <div id="stats"></div>
+  </section>
+  <input id="q" type="search" placeholder="🔍 Search games…" aria-label="Search games">
+  <nav id="chips"></nav>
+  <div class="grid" id="grid"></div>
+</main>
+<footer>© 2026 Game Hub</footer>
+<dialog id="profile">
+  <img id="pic" alt="" referrerpolicy="no-referrer">
+  <h2 id="pname"></h2>
+  <small id="puid"></small>
+  <ul id="scores"></ul>
+  <button class="btn" id="out">Sign out</button> <button class="btn ghost" id="pclose">Close</button>
+</dialog>
+<div id="player" hidden>
+  <div><b id="gname"></b><button class="btn" id="close">✕ Close</button></div>
+  <iframe id="frame" title="Game"></iframe>
+</div>
+<div id="toast" role="status"></div>
+<script type="module" src="home.js"></script>
+</body>
+</html>
