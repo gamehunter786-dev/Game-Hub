@@ -4,10 +4,10 @@ import {getFirestore,doc,getDoc,setDoc} from 'https://www.gstatic.com/firebasejs
 
 // PASTE YOUR FIREBASE CONFIG HERE
 const firebaseConfig={
-  apiKey:'PASTE_HERE',
-  authDomain:'PASTE_HERE',
-  projectId:'PASTE_HERE',
-  appId:'PASTE_HERE'
+  apiKey:'AIzaSyD25rG6WGZpYyiuT24ycHIcUCCepemvnPI',
+  authDomain:'jarvis-connect-816ce.firebaseapp.com',
+  projectId:'jarvis-connect-816ce',
+  appId:'1:336780686395:web:45fc527df86af6f8e1181e'
 };
 const configured=firebaseConfig.apiKey!=='PASTE_HERE';
 let auth,db,user=null,cat='All',busy=false;
