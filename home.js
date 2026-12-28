@@ -14,7 +14,6 @@ let auth,db,user=null,cat='All',busy=false;
 if(configured){const app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);}
 
 // name, category, icon, colours, folder (none = small game in classic.html), saved keys
-;
 const GAMES=[
   ['Crazy Street Racer V2.0','Racing','🏎️','#ff2e88,#5b1a8e','Crazy-street-racer-v2.0','csr_best'],
   ['Crazy Street Racer','Racing','🚗','#f97316,#7c2d12','Crazy-street-racer','csr_best'],
@@ -23,12 +22,7 @@ const GAMES=[
   ['Subway Runner','Arcade','🏃','#22c55e,#0e7490','Subway-runner','sr3_best sr_best'],
   ['Neon Dash','Arcade','🔷','#00c2ff,#3b1fa8','Geometry-dash','nd_best'],
   ['Neon Strike','Shooting','🔫','#b91c1c,#1e3a8a','Shooting-game','ns_best'],
-  ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-Blaster','gb_best'],
-  ['Memory Match','Puzzle','🃏','#ff9f1c,#c2255c'],
-  ['Tic Tac Toe','Strategy','⭕','#12b886,#0b4f6c'],
-  ['Math Challenge','Puzzle','➗','#845ef7,#1c7ed6'],
-  ['Word Scramble','Puzzle','🔤','#f06595,#7048e8'],
-  ['Number Guess','Puzzle','🔢','#37b24d,#1864ab']
+  ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-Blaster','gb_best']
 ].map(([n,c,i,col,dir,keys])=>({n,c,i,col,dir,keys}));
 const pathOf=g=>g.dir?g.dir+'/index.html':'classic.html';
 const hidden=new Set();
