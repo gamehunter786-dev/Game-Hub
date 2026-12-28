@@ -20,6 +20,7 @@ const GAMES=[
   ['Bike Racing','Racing','🏍️','#ef4444,#7f1d1d','Bike-Racing'],
   ['Bike Racing V2.0','Racing','🔥','#a855f7,#312e81','Bike-Racing-v2.0'],
   ['Subway Runner','Arcade','🏃','#22c55e,#0e7490','Subway-runner','sr3_best sr_best'],
+  ['Subway Runner V2.0','Arcade','🚆','#06b6d4,#155e75','Subway-runner-v2.0','sr3_best sr_best'],
   ['Neon Dash','Arcade','🔷','#00c2ff,#3b1fa8','Geometry-dash','nd_best'],
   ['Neon Strike','Shooting','🔫','#b91c1c,#1e3a8a','Shooting-game','ns_best'],
   ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-Blaster','gb_best']
