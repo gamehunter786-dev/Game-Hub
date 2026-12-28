@@ -14,15 +14,16 @@ let auth,db,user=null,cat='All',busy=false;
 if(configured){const app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);}
 
 // name, category, icon, colours, folder (none = small game in classic.html), saved keys
+;
 const GAMES=[
-  ['Crazy Street Racer','Racing','🏎️','#ff2e88,#5b1a8e','Crazy-street-racer-v2.0','csr_best'],
-  ['Crazy Bike Racer','Racing','🏍️','#f97316,#7c2d12','Crazy-bike-racer','cbr_save'],
+  ['Crazy Street Racer V2.0','Racing','🏎️','#ff2e88,#5b1a8e','Crazy-street-racer-v2.0','csr_best'],
+  ['Crazy Street Racer','Racing','🚗','#f97316,#7c2d12','Crazy-street-racer','csr_best'],
   ['Bike Racing','Racing','🏍️','#ef4444,#7f1d1d','Bike-Racing'],
   ['Bike Racing V2.0','Racing','🔥','#a855f7,#312e81','Bike-Racing-v2.0'],
-  ['Subway Runner','Arcade','🏃','#22c55e,#0e7490','Subway-Runner','sr3_best sr_best'],
+  ['Subway Runner','Arcade','🏃','#22c55e,#0e7490','Subway-runner','sr3_best sr_best'],
   ['Neon Dash','Arcade','🔷','#00c2ff,#3b1fa8','Geometry-dash','nd_best'],
-  ['Neon Strike','Shooting','🔫','#b91c1c,#1e3a8a','Neon-strike','ns_best'],
-  ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-blaster','gb_best'],
+  ['Neon Strike','Shooting','🔫','#b91c1c,#1e3a8a','Shooting-game','ns_best'],
+  ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-Blaster','gb_best'],
   ['Memory Match','Puzzle','🃏','#ff9f1c,#c2255c'],
   ['Tic Tac Toe','Strategy','⭕','#12b886,#0b4f6c'],
   ['Math Challenge','Puzzle','➗','#845ef7,#1c7ed6'],
