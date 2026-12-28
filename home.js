@@ -155,5 +155,5 @@ if(configured)onAuthStateChanged(auth,async u=>{
 addEventListener('pageshow',()=>{render();sync();});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){render();sync();}});
 // games that are not uploaded yet stay hidden
-[...new Set(GAMES.map(g=>pathOf(g)))].forEach(p=>fetch(p,{method:'HEAD'}).then(r=>{if(!r.ok){hidden.add(p);render();}}).catch(()=>{}));
+//[...new Set(GAMES.map(g=>pathOf(g)))].forEach(p=>fetch(p,{method:'HEAD'}).then(r=>{if(!r.ok){hidden.add(p);render();}}).catch(()=>{}));
 render();
