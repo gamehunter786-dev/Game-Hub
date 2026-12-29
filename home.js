@@ -25,7 +25,9 @@ const GAMES=[
   ['Neon Strike','Shooting','🔫','#b91c1c,#1e3a8a','Shooting-game','ns_best'],
   ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-Blaster','gb_best']
   ['Endless Runner','Arcade','👟','#ff7a18,#ff2e88','Endless-runner']
+  ['2048','Puzzle','🔢','#f59e0b,#92400e','2048']
 ].map(([n,c,i,col,dir,keys])=>({n,c,i,col,dir,keys}));
+
 const pathOf=g=>g.dir?g.dir+'/index.html':'classic.html';
 const hidden=new Set();
 const $=s=>document.querySelector(s);
