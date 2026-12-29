@@ -23,8 +23,8 @@ const GAMES=[
   ['Subway Runner V2.0','Arcade','🚆','#06b6d4,#155e75','Subway-runner-v2.0','sr3_best sr_best'],
   ['Neon Dash','Arcade','🔷','#00c2ff,#3b1fa8','Geometry-dash','nd_best'],
   ['Neon Strike','Shooting','🔫','#b91c1c,#1e3a8a','Shooting-game','ns_best'],
-  ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-Blaster','gb_best']
-  ['Endless Runner','Arcade','👟','#ff7a18,#ff2e88','Endless-runner']
+  ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-Blaster','gb_best'],
+  ['Endless Runner','Arcade','👟','#ff7a18,#ff2e88','Endless-runner'],
   ['2048','Puzzle','🔢','#f59e0b,#92400e','2048']
 ].map(([n,c,i,col,dir,keys])=>({n,c,i,col,dir,keys}));
 
