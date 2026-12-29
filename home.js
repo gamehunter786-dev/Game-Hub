@@ -46,6 +46,7 @@ let syncPromise = null;
    GAME DATABASE
 ===================================== */
 
+
 const GAMES = [
   ["Crazy Street Racer V2.0", "Racing", "🏎️", "#ff2e88,#5b1a8e", "Crazy-street-racer-v2.0", "csr_best"],
   ["Crazy Street Racer", "Racing", "🚗", "#f97316,#7c2d12", "Crazy-street-racer", "csr_best"],
@@ -57,7 +58,31 @@ const GAMES = [
   ["Neon Strike", "Shooting", "🔫", "#b91c1c,#1e3a8a", "Shooting-game", "ns_best"],
   ["Galaxy Blaster", "Shooting", "🚀", "#4c1d95,#0891b2", "Galaxy-Blaster", "gb_best"],
   ["Endless Runner", "Arcade", "👟", "#ff7a18,#ff2e88", "Endless-runner"],
-  ["2048", "Puzzle", "🔢", "#f59e0b,#92400e", null, null]
+  ["2048", "Puzzle", "🔢", "#f59e0b,#92400e", null, null],
+
+  // NEW 21 GAMES
+  ["Board Master", "Board", "♟️", "#0f766e,#164e63", "Board-game"],
+  ["Brick Breaker", "Arcade", "🧱", "#f97316,#9a3412", "Breakout"],
+  ["Casino Royale", "Casino", "🎰", "#be123c,#4c0519", "Casino-game"],
+  ["Tap Master", "Casual", "👆", "#7c3aed,#312e81", "Clicker-game"],
+  ["Drag & Drop", "Puzzle", "🧩", "#0891b2,#164e63", "Drag-and-drop-game"],
+  ["Fashion Designer", "Casual", "👗", "#db2777,#831843", "Dressup-game"],
+  ["Game of Life", "Puzzle", "🧬", "#16a34a,#14532d", "Game-of-life"],
+  ["Match 3 Mania", "Puzzle", "💎", "#9333ea,#581c87", "Match-3"],
+  ["Maze Runner", "Adventure", "🌀", "#0d9488,#134e4a", "Maze-game"],
+  ["Memory Match", "Puzzle", "🧠", "#2563eb,#1e3a8a", "Memory-game"],
+  ["Super Platformer", "Adventure", "🍄", "#ea580c,#7c2d12", "Platformer"],
+  ["Classic Pong", "Sports", "🏓", "#0284c7,#172554", "Pong"],
+  ["Puzzle Master", "Puzzle", "🧩", "#a855f7,#581c87", "Puzzle-game"],
+  ["Brain Quiz", "Quiz", "❓", "#ca8a04,#713f12", "Quiz-gamd"],
+  ["Speed Racing", "Racing", "🏁", "#dc2626,#450a0a", "Racing-game"],
+  ["Snake", "Arcade", "🐍", "#16a34a,#064e3b", "Snake"],
+  ["Space Shooter", "Shooting", "👾", "#4f46e5,#111827", "Space-shooter"],
+  ["Sports Arena", "Sports", "🏆", "#059669,#064e3b", "Sports-game"],
+  ["Block Tetris", "Puzzle", "🟦", "#2563eb,#312e81", "Tetris"],
+  ["Whack-a-Mole", "Arcade", "🐹", "#d97706,#78350f", "Whack-a-mole"],
+  ["Word Master", "Puzzle", "🔤", "#0e7490,#164e63", "Word-game"]
+
 ].map(([n, c, i, col, dir, keys]) => ({
   n, c, i, col, dir, keys
 }));
