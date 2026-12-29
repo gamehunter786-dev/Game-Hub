@@ -24,7 +24,7 @@ const GAMES=[
   ['Neon Dash','Arcade','🔷','#00c2ff,#3b1fa8','Geometry-dash','nd_best'],
   ['Neon Strike','Shooting','🔫','#b91c1c,#1e3a8a','Shooting-game','ns_best'],
   ['Galaxy Blaster','Shooting','🚀','#4c1d95,#0891b2','Galaxy-Blaster','gb_best']
-    ['Endless Runner','Arcade','👟','#ff7a18,#ff2e88','Endless-runner']
+  ['Endless Runner','Arcade','👟','#ff7a18,#ff2e88','Endless-runner']
 ].map(([n,c,i,col,dir,keys])=>({n,c,i,col,dir,keys}));
 const pathOf=g=>g.dir?g.dir+'/index.html':'classic.html';
 const hidden=new Set();
